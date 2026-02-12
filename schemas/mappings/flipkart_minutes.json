@@ -1,0 +1,33 @@
+{
+    "platform": "Flipkart Minutes",
+    "mappings": {
+        "product_id": [
+            "product_id"
+        ],
+        "product_name": [],
+        "brand": [
+            "brand",
+            "brand_csv",
+            "BrandName_gsheet"
+        ],
+        "category": [
+            "analytic_vertical",
+            "analytic_super_category",
+            "analytic_business_unit"
+        ],
+        "city": [
+            "city"
+        ],
+        "quantity": [
+            "units",
+            "SUM of units"
+        ],
+        "mrp": [
+            "mrp",
+            "SUM of mrp"
+        ],
+        "timestamp": [
+            "order_date_time"
+        ]
+    }
+}

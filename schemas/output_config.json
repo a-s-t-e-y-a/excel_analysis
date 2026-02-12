@@ -1,0 +1,20 @@
+{
+    "columns": [
+        "Year / month",
+        "product variant id",
+        "category_name",
+        "subcategory_name",
+        "GMV",
+        "Platform",
+        "Region"
+    ],
+    "internal_keys": {
+        "Year / month": "timestamp",
+        "product variant id": "product_id",
+        "category_name": "category",
+        "subcategory_name": "subcategory",
+        "GMV": "total_value",
+        "Platform": "platform",
+        "Region": "city"
+    }
+}

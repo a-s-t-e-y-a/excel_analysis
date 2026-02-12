@@ -1,0 +1,59 @@
+{
+  "fields": [
+    {
+      "name": "platform",
+      "type": "string",
+      "description": "Origin of the data"
+    },
+    {
+      "name": "product_id",
+      "type": "string",
+      "description": "Unique identifier for the product"
+    },
+    {
+      "name": "product_name",
+      "type": "string",
+      "description": "Human readable name of the product"
+    },
+    {
+      "name": "brand",
+      "type": "string",
+      "description": "Brand or Manufacturer name"
+    },
+    {
+      "name": "category",
+      "type": "string",
+      "description": "Primary product category"
+    },
+    {
+      "name": "subcategory",
+      "type": "string",
+      "description": "Secondary product category"
+    },
+    {
+      "name": "city",
+      "type": "string",
+      "description": "City or location identifying field"
+    },
+    {
+      "name": "quantity",
+      "type": "float",
+      "description": "Number of units sold"
+    },
+    {
+      "name": "mrp",
+      "type": "float",
+      "description": "Maximum Retail Price per unit"
+    },
+    {
+      "name": "total_value",
+      "type": "float",
+      "description": "Total sales value (GMV)"
+    },
+    {
+      "name": "timestamp",
+      "type": "datetime",
+      "description": "Date and time of the transaction"
+    }
+  ]
+}

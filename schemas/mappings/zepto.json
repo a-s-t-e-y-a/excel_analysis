@@ -1,0 +1,46 @@
+{
+    "platform": "Zepto",
+    "mappings": {
+        "product_id": [
+            "SKU Number",
+            "product_variant_id"
+        ],
+        "product_name": [
+            "SKU Name",
+            "sku"
+        ],
+        "brand": [
+            "Brand Name",
+            "brand_name"
+        ],
+        "category": [
+            "SKU Category",
+            "category_name"
+        ],
+        "subcategory": [
+            "SKU Sub Category",
+            "subcategory_name"
+        ],
+        "city": [
+            "City",
+            "city_name"
+        ],
+        "quantity": [
+            "Sales (Qty) - Units",
+            "quantity"
+        ],
+        "mrp": [
+            "MRP"
+        ],
+        "total_value": [
+            "Gross Merchandise Value",
+            "gmv"
+        ],
+        "timestamp": [
+            "Date",
+            "month",
+            "Month",
+            "Year"
+        ]
+    }
+}

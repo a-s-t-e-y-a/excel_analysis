@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+.uv/
+
+# Data (local processed/raw files)
+data/
+
+# OS
+.DS_Store

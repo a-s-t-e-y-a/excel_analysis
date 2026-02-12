@@ -1,0 +1,29 @@
+{
+    "platform": "Blinkit",
+    "mappings": {
+        "product_id": [
+            "item_id"
+        ],
+        "product_name": [
+            "item_name"
+        ],
+        "brand": [
+            "manufactu"
+        ],
+        "city": [
+            "city_name"
+        ],
+        "category": [
+            "category"
+        ],
+        "quantity": [
+            "qty_sold"
+        ],
+        "mrp": [
+            "mrp"
+        ],
+        "timestamp": [
+            "date"
+        ]
+    }
+}
